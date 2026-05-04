@@ -23,15 +23,7 @@ This project helps to:
  * Predict future demand
  * Optimize inventory
  * Reduce losses
-
---
-
-###  Solution Approach
-
-```
-Data → Preprocessing → Feature Engineering → TFT Model → FastAPI → Prediction
-```
-
+ * 
 --
 
 ###  Features
